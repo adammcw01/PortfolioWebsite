@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+<svg width="64" height="64" xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg">
+ <g class="layer">
+  <title>Layer 1</title>
+  <circle cx="32" cy="32" fill="#38bdf8" id="svg_1" r="32"/>
+  <text fill="#0f172a" font-family="system-ui, -apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, sans-serif" font-size="36" font-weight="700" id="svg_2" style="cursor: move;" text-anchor="middle" x="32" y="44">AM</text>
+ </g>
+</svg>
