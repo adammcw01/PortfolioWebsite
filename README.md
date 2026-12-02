@@ -50,12 +50,6 @@ npm run preview
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-## Structure
-
-> What goes here?
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
 ## License
 Distributed under the MIT license. See LICENSE for details.
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
